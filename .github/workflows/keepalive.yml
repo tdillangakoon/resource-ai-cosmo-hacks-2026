@@ -1,0 +1,14 @@
+# Render's free tier sleeps after ~15 minutes idle. Set a repository VARIABLE API_URL (Settings > Variables),
+# e.g. https://resource-api.onrender.com. Turn this workflow off after the event.
+name: Keep API warm
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    if: ${{ vars.API_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS --max-time 90 "${{ vars.API_URL }}/health" || echo "ping failed (service may be waking up)"

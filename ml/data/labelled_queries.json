@@ -1,0 +1,269 @@
+[
+  {
+    "query": "something to keep my room cool",
+    "relevant": [
+      "s01",
+      "s02",
+      "s34"
+    ]
+  },
+  {
+    "query": "equipment to show slides",
+    "relevant": [
+      "s03"
+    ]
+  },
+  {
+    "query": "calculator for engineering exams",
+    "relevant": [
+      "s04"
+    ]
+  },
+  {
+    "query": "data structures book",
+    "relevant": [
+      "s05"
+    ]
+  },
+  {
+    "query": "maths textbook for first year",
+    "relevant": [
+      "s06"
+    ]
+  },
+  {
+    "query": "place to study at home",
+    "relevant": [
+      "s07",
+      "s08"
+    ]
+  },
+  {
+    "query": "somewhere to sit while working",
+    "relevant": [
+      "s08"
+    ]
+  },
+  {
+    "query": "storage for my books",
+    "relevant": [
+      "s09"
+    ]
+  },
+  {
+    "query": "something to sleep on",
+    "relevant": [
+      "s10"
+    ]
+  },
+  {
+    "query": "school clothes for my son",
+    "relevant": [
+      "s11"
+    ]
+  },
+  {
+    "query": "protective clothing for chemistry practical",
+    "relevant": [
+      "s12"
+    ]
+  },
+  {
+    "query": "chemistry practical equipment",
+    "relevant": [
+      "s13"
+    ]
+  },
+  {
+    "query": "cricket gear",
+    "relevant": [
+      "s14"
+    ]
+  },
+  {
+    "query": "something to play football",
+    "relevant": [
+      "s15"
+    ]
+  },
+  {
+    "query": "racquet sports",
+    "relevant": [
+      "s16"
+    ]
+  },
+  {
+    "query": "cook rice",
+    "relevant": [
+      "s17"
+    ]
+  },
+  {
+    "query": "boil water quickly",
+    "relevant": [
+      "s18"
+    ]
+  },
+  {
+    "query": "cook dhal faster",
+    "relevant": [
+      "s19"
+    ]
+  },
+  {
+    "query": "raise my laptop for better posture",
+    "relevant": [
+      "s20"
+    ]
+  },
+  {
+    "query": "keyboard for my laptop",
+    "relevant": [
+      "s21"
+    ]
+  },
+  {
+    "query": "internet wifi device",
+    "relevant": [
+      "s22"
+    ]
+  },
+  {
+    "query": "iron my clothes",
+    "relevant": [
+      "s23"
+    ]
+  },
+  {
+    "query": "stay dry in the monsoon",
+    "relevant": [
+      "s24"
+    ]
+  },
+  {
+    "query": "reading books for kids in sinhala",
+    "relevant": [
+      "s25"
+    ]
+  },
+  {
+    "query": "A/L physics revision material",
+    "relevant": [
+      "s26"
+    ]
+  },
+  {
+    "query": "learn to play an instrument",
+    "relevant": [
+      "s27"
+    ]
+  },
+  {
+    "query": "technical drawing tools",
+    "relevant": [
+      "s28"
+    ]
+  },
+  {
+    "query": "protect from mosquitoes while sleeping",
+    "relevant": [
+      "s29"
+    ]
+  },
+  {
+    "query": "fix things around the house",
+    "relevant": [
+      "s30"
+    ]
+  },
+  {
+    "query": "more power sockets for my desk",
+    "relevant": [
+      "s31"
+    ]
+  },
+  {
+    "query": "lunch for school",
+    "relevant": [
+      "s32"
+    ]
+  },
+  {
+    "query": "furniture for a newborn",
+    "relevant": [
+      "s33"
+    ]
+  },
+  {
+    "query": "fan",
+    "relevant": [
+      "s01",
+      "s02",
+      "s34"
+    ]
+  },
+  {
+    "query": "projector",
+    "relevant": [
+      "s03"
+    ]
+  },
+  {
+    "query": "textbook",
+    "relevant": [
+      "s05",
+      "s06"
+    ]
+  },
+  {
+    "query": "desk",
+    "relevant": [
+      "s07"
+    ]
+  },
+  {
+    "query": "uniform",
+    "relevant": [
+      "s11"
+    ]
+  },
+  {
+    "query": "gear for sport",
+    "relevant": [
+      "s14",
+      "s15",
+      "s16"
+    ]
+  },
+  {
+    "query": "kitchen appliances",
+    "relevant": [
+      "s17",
+      "s18",
+      "s19"
+    ]
+  },
+  {
+    "query": "cheap furniture for a student room",
+    "relevant": [
+      "s07",
+      "s08",
+      "s09",
+      "s10"
+    ]
+  },
+  {
+    "query": "accessories for a desk setup",
+    "relevant": [
+      "s20",
+      "s21",
+      "s31"
+    ]
+  },
+  {
+    "query": "past exam papers",
+    "relevant": [
+      "s26"
+    ]
+  }
+]
