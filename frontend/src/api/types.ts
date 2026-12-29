@@ -20,8 +20,12 @@ export type Draft = S["ListingDraft"];
 export type TokenPair = S["TokenOut"];
 
 export const CATEGORIES = [
-  "appliances", "electronics", "furniture", "books", "stationery", "clothing", "uniforms",
-  "sports", "kitchen", "tools", "lab", "toys", "music", "other",
+  "appliances", "bags", "bamboo_cane", "banana_fibre", "books", "broken_furniture",
+  "building_materials", "calculators", "clothing", "coconut_husks", "coconut_shells",
+  "computer_accessories", "electronics", "fabric_offcuts", "footwear", "furniture",
+  "glass", "kitchen", "lab", "metal_scraps", "music", "old_tyres", "paddy_straw",
+  "paper_cardboard", "plastics", "sports", "stationery", "tools", "toys", "uniforms",
+  "wood", "other",
 ] as const; // prettier-ignore
 export const CONDITIONS = ["new", "good", "fair", "worn"] as const;
 export const LISTING_TYPES = ["donate", "swap", "borrow", "sell"] as const;

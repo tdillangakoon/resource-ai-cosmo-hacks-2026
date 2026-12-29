@@ -70,6 +70,7 @@ def cards_for(db: Session, listings: list[Listing]) -> list[ListingCard]:
             condition=x.condition.value,
             listing_type=x.listing_type.value,
             price_label=x.price_label,
+            unit_price_lkr=x.unit_price_lkr,
             quantity_available=x.quantity_available,
             area_name=x.area_name,
             status=x.status.value,

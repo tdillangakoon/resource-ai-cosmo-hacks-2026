@@ -14,8 +14,8 @@ describe("listing form validation", () => {
     expect(Object.keys(validate(EMPTY_FORM, t)).sort()).toEqual(["category", "community_id", "title"]);
   });
   it("needs a price when selling, but not for other types", () => {
-    expect(validate({ ...ok, listing_type: "sell" }, t).price_label).toBeTruthy();
-    expect(validate({ ...ok, listing_type: "sell", price_label: "LKR 500" }, t)).toEqual({});
+    expect(validate({ ...ok, listing_type: "sell" }, t).unit_price_lkr).toBeTruthy();
+    expect(validate({ ...ok, listing_type: "sell", unit_price_lkr: "500" }, t)).toEqual({});
     expect(validate({ ...ok, listing_type: "swap" }, t)).toEqual({});
   });
   it("keeps quantity within 1 to 1000 and whole", () => {
@@ -30,11 +30,11 @@ vi.mock("../auth/AuthContext", () => ({ useAuth: () => auth.value }));
 
 function guarded(platformAdmin = false) {
   return (
-    <Routes>
-      <Route path="/login" element={<p>login page</p>} />
-      <Route path="/" element={<p>home page</p>} />
-      <Route path="/secret" element={<RequireAuth platformAdmin={platformAdmin}><p>secret page</p></RequireAuth>} />
-    </Routes>
+      <Routes>
+        <Route path="/login" element={<p>login page</p>} />
+        <Route path="/" element={<p>home page</p>} />
+        <Route path="/secret" element={<RequireAuth platformAdmin={platformAdmin}><p>secret page</p></RequireAuth>} />
+      </Routes>
   );
 }
 

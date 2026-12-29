@@ -144,6 +144,7 @@ def create_listing(
         quantity_available=body.quantity,
         listing_type=ListingType(body.listing_type),
         price_label=body.price_label,
+        unit_price_lkr=body.unit_price_lkr,
         lat=body.lat,
         lng=body.lng,
         area_name=body.area_name,
@@ -232,6 +233,7 @@ def update_listing(
             )
     else:
         data["price_label"] = None
+        data["unit_price_lkr"] = None
     lat = data["lat"] if "lat" in data else x.lat
     lng = data["lng"] if "lng" in data else x.lng
     if (lat is None) != (lng is None):

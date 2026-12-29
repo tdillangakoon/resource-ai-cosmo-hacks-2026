@@ -1021,6 +1021,8 @@ export interface components {
             /** Image Url */
             image_url: string | null;
             community: components["schemas"]["CommunityBadge"];
+            /** Unit Price Lkr */
+            unit_price_lkr?: number | null;
         };
         /** ListingCreate */
         ListingCreate: {
@@ -1062,6 +1064,8 @@ export interface components {
             lng?: number | null;
             /** Area Name */
             area_name?: string | null;
+            /** Unit Price Lkr */
+            unit_price_lkr?: number | null;
         };
         /** ListingDetail */
         ListingDetail: {
@@ -1094,6 +1098,8 @@ export interface components {
             /** Image Url */
             image_url: string | null;
             community: components["schemas"]["CommunityBadge"];
+            /** Unit Price Lkr */
+            unit_price_lkr?: number | null;
             /** Description */
             description: string;
             /** Quantity Total */
@@ -1188,6 +1194,8 @@ export interface components {
             lng?: number | null;
             /** Area Name */
             area_name?: string | null;
+            /** Unit Price Lkr */
+            unit_price_lkr?: number | null;
         };
         /** Location */
         Location: {

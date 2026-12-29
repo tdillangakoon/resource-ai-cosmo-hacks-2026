@@ -24,7 +24,8 @@ from app.db.models import (
 NOTES = [
     "Items reused counts units in completed exchanges, confirmed by both people.",
     "Purchases avoided counts only exchanges where the recipient said they would otherwise have bought the item.",
-    "Estimated savings = purchases avoided x placeholder reference prices per category. It is an estimate, not verified savings.",
+    "Estimated savings = purchases avoided x the listing's unit price, or a placeholder category price. "
+    "It is an estimate, not verified savings.",
     "No carbon-saving figures are claimed.",
 ]
 
@@ -36,6 +37,7 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
     rows = db.execute(
         select(
             Listing.category,
+            Listing.unit_price_lkr,
             ExchangeRequest.quantity,
             ExchangeRequest.completed_at,
             Feedback.would_have_bought,
@@ -44,14 +46,14 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
         .outerjoin(
             Feedback,
             (Feedback.exchange_id == ExchangeRequest.id) & (Feedback.user_id == ExchangeRequest.requester_id),
-        )
+            )
         .where(*done, *scope)
     ).all()
 
     by_category: dict[str, int] = defaultdict(int)
     weekly: dict[str, int] = defaultdict(int)
     avoided = savings = reused = 0
-    for category, qty, completed_at, would_buy in rows:
+    for category, unit_price, qty, completed_at, would_buy in rows:
         reused += qty
         by_category[category] += qty
         if completed_at:
@@ -59,7 +61,7 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
             weekly[monday] += qty
         if would_buy is True:
             avoided += qty
-            savings += qty * REFERENCE_PRICE_LKR.get(category, REFERENCE_PRICE_LKR["other"])
+            savings += qty * (unit_price or REFERENCE_PRICE_LKR.get(category, 0))
 
     ever_listed = [
         Listing.approved_at.is_not(None),
@@ -67,7 +69,7 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
         *scope,
     ]
     approved_qty = (
-        db.scalar(select(func.coalesce(func.sum(Listing.quantity_total), 0)).where(*ever_listed)) or 0
+            db.scalar(select(func.coalesce(func.sum(Listing.quantity_total), 0)).where(*ever_listed)) or 0
     )
     active = db.scalar(
         select(func.count())

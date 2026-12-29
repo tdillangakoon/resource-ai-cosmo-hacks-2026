@@ -151,7 +151,9 @@
     "translateFailed": "Translation is unavailable right now.",
     "translateLogin": "Log in to translate",
     "uploading": "Uploading photo {{current}} of {{total}}…",
-    "completedBy_one": "1 completed exchange"
+    "completedBy_one": "1 completed exchange",
+    "unitPrice": "Price for one item (LKR)",
+    "unitPriceHint": "Enter the price of ONE item, e.g. 10 per coconut shell. To give it free, choose Give away."
   },
   "category": {
     "appliances": "Appliances",
@@ -167,6 +169,24 @@
     "lab": "Lab",
     "toys": "Toys",
     "music": "Music",
+    "bags": "Bags",
+    "bamboo_cane": "Bamboo and cane",
+    "banana_fibre": "Banana fibre and leaves",
+    "broken_furniture": "Broken furniture",
+    "building_materials": "Leftover building materials",
+    "calculators": "Calculators",
+    "coconut_husks": "Coconut husks and coir",
+    "coconut_shells": "Coconut shells",
+    "computer_accessories": "Computer accessories",
+    "fabric_offcuts": "Fabric offcuts",
+    "footwear": "Footwear",
+    "glass": "Glass bottles and jars",
+    "metal_scraps": "Metal scraps and tins",
+    "old_tyres": "Old tyres",
+    "paddy_straw": "Paddy husk and straw",
+    "paper_cardboard": "Paper and cardboard",
+    "plastics": "Plastic bottles and containers",
+    "wood": "Wood offcuts and sawdust",
     "other": "Other"
   },
   "condition": {

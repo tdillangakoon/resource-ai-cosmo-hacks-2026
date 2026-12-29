@@ -28,6 +28,7 @@ export default function ListingEdit() {
       setValues({
         community_id: l.community.id, title: l.title, description: l.description, category: l.category, condition: l.condition,
         quantity: l.quantity_total, listing_type: l.listing_type, price_label: l.price_label ?? "", area_name: l.area_name ?? "",
+        unit_price_lkr: String(l.unit_price_lkr ?? ""),
         location: l.location ? { lat: l.location.lat, lng: l.location.lng } : null,
       }); // prettier-ignore
   }, [l, values]);
@@ -48,6 +49,7 @@ export default function ListingEdit() {
         title: v.title.trim(), description: v.description.trim(), category: v.category, condition: v.condition as "good",
         quantity: v.quantity, listing_type: v.listing_type as "donate",
         price_label: v.listing_type === "sell" ? v.price_label.trim() : undefined,
+        unit_price_lkr: v.listing_type === "sell" ? Number(v.unit_price_lkr) : undefined,
         lat: v.location?.lat, lng: v.location?.lng, area_name: v.area_name.trim() || undefined,
       }); // prettier-ignore
       for (let i = 0; i < newFiles.length; i++) await api.listings.uploadImage(id, await prepareImage(newFiles[i]), `photo-${i + 1}.jpg`);

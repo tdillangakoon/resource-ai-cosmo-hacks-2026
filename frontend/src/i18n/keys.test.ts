@@ -29,7 +29,7 @@ describe("translations", () => {
     const used = new Set<string>();
     for (const text of Object.values(sources)) for (const m of text.matchAll(/\bt\(\s*"([\w.]+)"/g)) used.add(m[1]);
     const dynamic = [
-      ...["appliances", "electronics", "furniture", "books", "stationery", "clothing", "uniforms", "sports", "kitchen", "tools", "lab", "toys", "music", "other"].map((c) => `category.${c}`),
+      ...["appliances", "bags", "bamboo_cane", "banana_fibre", "books", "broken_furniture", "building_materials", "calculators", "clothing", "coconut_husks", "coconut_shells", "computer_accessories", "electronics", "fabric_offcuts", "footwear", "furniture", "glass", "kitchen", "lab", "metal_scraps", "music", "old_tyres", "paddy_straw", "paper_cardboard", "plastics", "sports", "stationery", "tools", "toys", "uniforms", "wood", "other"].map((c) => `category.${c}`),
       ...["new", "good", "fair", "worn"].map((c) => `condition.${c}`),
       ...["donate", "swap", "borrow", "sell"].map((c) => `type.${c}`),
       ...["pending", "approved", "reserved", "completed", "rejected", "deactivated", "accepted", "cancelled"].map((c) => `status.${c}`),

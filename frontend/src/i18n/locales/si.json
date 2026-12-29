@@ -151,7 +151,9 @@
     "translateFailed": "පරිවර්තනය දැන් ලබා ගත නොහැක.",
     "translateLogin": "පරිවර්තනයට පිවිසෙන්න",
     "uploading": "ඡායාරූප {{total}} න් {{current}} වැනි එක උඩුගත කරමින්…",
-    "completedBy_one": "සම්පූර්ණ කළ හුවමාරු 1ක්"
+    "completedBy_one": "සම්පූර්ණ කළ හුවමාරු 1ක්",
+    "unitPrice": "Price for one item (LKR)",
+    "unitPriceHint": "Enter the price of ONE item, e.g. 10 per coconut shell. To give it free, choose Give away."
   },
   "category": {
     "appliances": "ගෘහ විදුලි උපකරණ",
@@ -167,6 +169,24 @@
     "lab": "විද්‍යාගාර",
     "toys": "සෙල්ලම් බඩු",
     "music": "සංගීතය",
+    "bags": "බෑග්",
+    "bamboo_cane": "උණ බම්බු සහ වේවැල්",
+    "banana_fibre": "කෙසෙල් කෙඳි සහ කොළ",
+    "broken_furniture": "කැඩුණු ගෘහ භාණ්ඩ",
+    "building_materials": "ඉතිරි වූ ඉදිකිරීම් ද්‍රව්‍ය",
+    "calculators": "ගණක යන්ත්‍ර",
+    "coconut_husks": "පොල් ලෙලි සහ කොහු",
+    "coconut_shells": "පොල් කටු",
+    "computer_accessories": "පරිගණක උපාංග",
+    "fabric_offcuts": "රෙදි කැබලි",
+    "footwear": "පාවහන්",
+    "glass": "වීදුරු බෝතල් සහ භාජන",
+    "metal_scraps": "ලෝහ කැබලි සහ ටින්",
+    "old_tyres": "පැරණි ටයර්",
+    "paddy_straw": "වී පොතු සහ පිදුරු",
+    "paper_cardboard": "කඩදාසි සහ කාඩ්බෝඩ්",
+    "plastics": "ප්ලාස්ටික් බෝතල් සහ බහාලුම්",
+    "wood": "දැව කැබලි සහ ලී කුඩු",
     "other": "වෙනත්"
   },
   "condition": {

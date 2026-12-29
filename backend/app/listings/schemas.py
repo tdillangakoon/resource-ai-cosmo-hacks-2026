@@ -29,6 +29,7 @@ class ListingCreate(BaseModel):
     lat: float | None = Field(default=None, ge=-90, le=90)
     lng: float | None = Field(default=None, ge=-180, le=180)
     area_name: str | None = Field(default=None, max_length=120)
+    unit_price_lkr: int | None = Field(default=None, ge=1, le=10_000_000)
 
     _cat = field_validator("category")(_check_category)
 
@@ -36,10 +37,12 @@ class ListingCreate(BaseModel):
     def _rules(self):
         if (self.lat is None) != (self.lng is None):
             raise ValueError("Give both lat and lng, or neither")
-        if self.listing_type == "sell" and not (self.price_label or "").strip():
-            raise ValueError("A price label is required for items for sale")
         if self.listing_type != "sell":
-            self.price_label = None
+            self.price_label = self.unit_price_lkr = None
+        elif self.unit_price_lkr:
+            self.price_label = f"LKR {self.unit_price_lkr:,} each"
+        elif not (self.price_label or "").strip():
+            raise ValueError("A price is required for items for sale")
         self.title = self.title.strip()
         return self
 
@@ -55,12 +58,17 @@ class ListingUpdate(BaseModel):
     lat: float | None = Field(default=None, ge=-90, le=90)
     lng: float | None = Field(default=None, ge=-180, le=180)
     area_name: str | None = Field(default=None, max_length=120)
+    unit_price_lkr: int | None = Field(default=None, ge=1, le=10_000_000)
 
     @field_validator("category")
     @classmethod
     def _cat(cls, v):
         return None if v is None else _check_category(v)
-
+    @model_validator(mode="after")
+    def _price(self):
+        if self.unit_price_lkr:
+            self.price_label = f"LKR {self.unit_price_lkr:,} each"
+        return self
 
 class ApprovalIn(BaseModel):
     status: Literal["approved", "rejected"]
@@ -87,6 +95,7 @@ class ListingCard(BaseModel):
     created_at: datetime
     image_url: str | None
     community: CommunityBadge
+    unit_price_lkr: int | None = None
 
 
 class ImageOut(BaseModel):

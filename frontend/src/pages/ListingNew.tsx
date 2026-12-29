@@ -59,6 +59,7 @@ export default function ListingNew() {
         quantity: values.quantity,
         listing_type: values.listing_type as "donate",
         price_label: values.listing_type === "sell" ? values.price_label.trim() : undefined,
+        unit_price_lkr: values.listing_type === "sell" ? Number(values.unit_price_lkr) : undefined,
         lat: values.location?.lat,
         lng: values.location?.lng,
         area_name: values.area_name.trim() || undefined,

@@ -164,6 +164,7 @@ class Listing(IdMixin, Base):
     quantity_available: Mapped[int] = mapped_column(Integer, default=1)
     listing_type: Mapped[ListingType] = mapped_column(_enum(ListingType))
     price_label: Mapped[str | None] = mapped_column(String(60))  # sell = label only, no payments
+    unit_price_lkr: Mapped[int | None] = mapped_column(Integer)  # price of ONE item
     lat: Mapped[float | None] = mapped_column(Float)
     lng: Mapped[float | None] = mapped_column(Float)
     area_name: Mapped[str | None] = mapped_column(String(120))  # public; exact address never stored

@@ -151,7 +151,9 @@
     "translateFailed": "மொழிபெயர்ப்பு இப்போது கிடைக்கவில்லை.",
     "translateLogin": "மொழிபெயர்க்க உள்நுழையவும்",
     "uploading": "{{total}} இல் {{current}} வது படத்தைப் பதிவேற்றுகிறது…",
-    "completedBy_one": "1 நிறைவடைந்த பரிமாற்றம்"
+    "completedBy_one": "1 நிறைவடைந்த பரிமாற்றம்",
+    "unitPrice": "Price for one item (LKR)",
+    "unitPriceHint": "Enter the price of ONE item, e.g. 10 per coconut shell. To give it free, choose Give away."
   },
   "category": {
     "appliances": "மின்சாதனங்கள்",
@@ -167,6 +169,24 @@
     "lab": "ஆய்வகம்",
     "toys": "பொம்மைகள்",
     "music": "இசை",
+    "bags": "பைகள்",
+    "bamboo_cane": "மூங்கில் மற்றும் பிரம்பு",
+    "banana_fibre": "வாழை நார் மற்றும் இலைகள்",
+    "broken_furniture": "உடைந்த தளபாடங்கள்",
+    "building_materials": "மீதமுள்ள கட்டுமானப் பொருட்கள்",
+    "calculators": "கணிப்பான்கள்",
+    "coconut_husks": "தேங்காய் நார்க்கழிவுகள் மற்றும் கொயர் நார்",
+    "coconut_shells": "தேங்காய் சிரட்டைகள்",
+    "computer_accessories": "கணினி உபகரணங்கள்",
+    "fabric_offcuts": "துணித் துண்டுகள்",
+    "footwear": "காலணிகள்",
+    "glass": "கண்ணாடிப் போத்தல்கள் மற்றும் ஜாடிகள்",
+    "metal_scraps": "உலோகத் துண்டுகள் மற்றும் தகர டின்கள்",
+    "old_tyres": "பழைய ரயர்கள்",
+    "paddy_straw": "நெல் உமி மற்றும் வைக்கோல்",
+    "paper_cardboard": "காகிதம் மற்றும் அட்டைப்பெட்டி",
+    "plastics": "பிளாஸ்டிக் போத்தல்கள் மற்றும் கொள்கலன்கள்",
+    "wood": "மரத் துண்டுகள் மற்றும் மரத்தூள்",
     "other": "மற்றவை"
   },
   "condition": {
