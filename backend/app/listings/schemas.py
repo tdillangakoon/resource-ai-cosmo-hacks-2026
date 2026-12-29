@@ -64,11 +64,13 @@ class ListingUpdate(BaseModel):
     @classmethod
     def _cat(cls, v):
         return None if v is None else _check_category(v)
+
     @model_validator(mode="after")
     def _price(self):
         if self.unit_price_lkr:
             self.price_label = f"LKR {self.unit_price_lkr:,} each"
         return self
+
 
 class ApprovalIn(BaseModel):
     status: Literal["approved", "rejected"]

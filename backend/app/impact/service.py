@@ -46,7 +46,7 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
         .outerjoin(
             Feedback,
             (Feedback.exchange_id == ExchangeRequest.id) & (Feedback.user_id == ExchangeRequest.requester_id),
-            )
+        )
         .where(*done, *scope)
     ).all()
 
@@ -69,7 +69,7 @@ def summary(db: Session, community_id: uuid.UUID | None) -> dict:
         *scope,
     ]
     approved_qty = (
-            db.scalar(select(func.coalesce(func.sum(Listing.quantity_total), 0)).where(*ever_listed)) or 0
+        db.scalar(select(func.coalesce(func.sum(Listing.quantity_total), 0)).where(*ever_listed)) or 0
     )
     active = db.scalar(
         select(func.count())
