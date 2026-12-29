@@ -61,8 +61,7 @@ test("signed-out visitors can browse, and private pages send them to log in", as
   await page.goto("/browse");
   const cards = page.locator("a[href^='/listings/']");
   await expect(cards.first()).toBeVisible();
-  await page.getByLabel("Category").fill("Books");
-  await page.getByRole("button", { name: "Books", exact: true }).click();
+  await page.getByLabel("Category").selectOption("books");
   await expect(cards.filter({ hasText: "Books" }).first()).toBeVisible();
   await expect(cards.filter({ hasText: "Appliances" })).toHaveCount(0); // the filter really filters
 
