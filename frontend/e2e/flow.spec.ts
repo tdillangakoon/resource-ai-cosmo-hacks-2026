@@ -61,7 +61,8 @@ test("signed-out visitors can browse, and private pages send them to log in", as
   await page.goto("/browse");
   const cards = page.locator("a[href^='/listings/']");
   await expect(cards.first()).toBeVisible();
-  await page.getByLabel("Category").selectOption("books");
+  await page.getByLabel("Category").fill("Books");
+  await page.getByRole("button", { name: "Books", exact: true }).click();
   await expect(cards.filter({ hasText: "Books" }).first()).toBeVisible();
   await expect(cards.filter({ hasText: "Appliances" })).toHaveCount(0); // the filter really filters
 
@@ -127,7 +128,8 @@ test("owner posts an item with a photo and a map pin; it stays hidden until appr
 
   await page.getByLabel("Title").fill(title);
   await page.getByLabel("Description").fill("Small three-speed desk fan, very quiet.");
-  await page.getByLabel("Category", { exact: true }).selectOption("appliances");
+  await page.getByLabel("Category", { exact: true }).fill("Appliances");
+  await page.getByRole("button", { name: "Appliances", exact: true }).click();
   await page.locator(".leaflet-container").click({ position: { x: 200, y: 120 } });
   await expect(page.getByText(/^\d+\.\d{3}, \d+\.\d{3}$/)).toBeVisible();
   await page.getByLabel(/^Area name/).fill("Kandy");
